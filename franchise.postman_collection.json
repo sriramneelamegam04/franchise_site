@@ -1,0 +1,1091 @@
+{
+	"info": {
+		"_postman_id": "c0b8eb56-8bff-4066-8975-0c988288aad5",
+		"name": "franchise",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47150003",
+		"_collection_link": "https://security-explorer-66566915-7987225.postman.co/workspace/Sriram-Neelamegam's-Workspace~4bbbac3b-83b0-40bd-8e96-a3401c510945/collection/47150003-c0b8eb56-8bff-4066-8975-0c988288aad5?action=share&source=collection_link&creator=47150003"
+	},
+	"item": [
+		{
+			"name": "auth",
+			"item": [
+				{
+					"name": "registration.php",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Qads test\",\r\n  \"email\": \"Qads@gmail.com\",\r\n  \"password\": \"Qads@123\"\r\n  \r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost/franchise/auth/registration.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"auth",
+								"registration.php"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "login.php",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"email\": \"admin@example.com\",\r\n  \"password\": \"Admin@123\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost/franchise/auth/login.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"auth",
+								"login.php"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "logout.php",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NTY5NjMzMTgsIm5iZiI6MTc1Njk2MzMxOCwiZXhwIjoxNzU3MDQ5NzE4LCJpc3MiOiJiaWxsaW5nLWJhY2tlbmQiLCJ1c2VyX2lkIjo3LCJvcmdfaWQiOjYsInJvbGUiOiJhZG1pbiJ9.AmYwwa_Tz58MnZiKMKPWtqPTi2y3TSKjL5jcJaJ3fhg",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost/franchise/auth/logout.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"auth",
+								"logout.php"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "users",
+			"item": [
+				{
+					"name": "view.php",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoyLCJlbWFpbCI6InFhZHNAZ21haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTcwNDk5NDEsImV4cCI6MTc1NzA1MzU0MX0.kbggvkcoY-2cpVlmOknG3Z2cVWu25RLXQUkJfbKcFPQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost/franchise/users/view.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"users",
+								"view.php"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update.php",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJlbWFpbCI6ImFkbWluQGV4YW1wbGUuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTY5ODQ2MTksImV4cCI6MTc1Njk4ODIxOX0.wOuDwXjuLaZu-Xhdv3xOkNF6kd6-JfjnzkKst7NC188",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Test Updated\",\r\n  \"email\": \"user@example.com\",\r\n  \"password\": \"User@1234\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost/franchise/users/update.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"users",
+								"update.php"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "search.php",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJlbWFpbCI6ImFkbWluQGV4YW1wbGUuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzU2OTg1NDc5LCJleHAiOjE3NTY5ODkwNzl9.QD0zIW0e6Qu12g6kI6LP-NL91Gr_m7SW5J53P3quhjw",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost/franchise/users/search.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"users",
+								"search.php"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "franchise",
+			"item": [
+				{
+					"name": "create.php",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJlbWFpbCI6ImFkbWluQGV4YW1wbGUuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzU2OTg1NDc5LCJleHAiOjE3NTY5ODkwNzl9.QD0zIW0e6Qu12g6kI6LP-NL91Gr_m7SW5J53P3quhjw",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "Hello",
+									"type": "text"
+								},
+								{
+									"key": "mobile",
+									"value": "9874563210",
+									"type": "text"
+								},
+								{
+									"key": "address",
+									"value": "periyar silai , kkdi",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "hello@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "logo_img",
+									"type": "file",
+									"src": "/C:/Users/dheer/OneDrive/Pictures/Screenshots/Screenshot 2025-09-03 172208.png"
+								},
+								{
+									"key": "business_name",
+									"value": "hello Business Ltd",
+									"type": "text"
+								},
+								{
+									"key": "business_address",
+									"value": "Street 101",
+									"type": "text"
+								},
+								{
+									"key": "gst_num ",
+									"value": "GST12345",
+									"type": "text"
+								},
+								{
+									"key": "bankaccount_holdername",
+									"value": "hello",
+									"type": "text"
+								},
+								{
+									"key": "acc_num",
+									"value": "1234567890",
+									"type": "text"
+								},
+								{
+									"key": "bank_details",
+									"value": "Main bank Peru",
+									"type": "text"
+								},
+								{
+									"key": "user_id",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost/franchise/franchise/create.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"franchise",
+								"create.php"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update.php",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJlbWFpbCI6ImFkbWluQGV4YW1wbGUuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzU2OTg1NDc5LCJleHAiOjE3NTY5ODkwNzl9.QD0zIW0e6Qu12g6kI6LP-NL91Gr_m7SW5J53P3quhjw",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "hello karthick",
+									"type": "text"
+								},
+								{
+									"key": "mobile",
+									"value": "9998887777",
+									"type": "text"
+								},
+								{
+									"key": "id",
+									"value": "5",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost/franchise/franchise/update.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"franchise",
+								"update.php"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "search.php",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJlbWFpbCI6ImFkbWluQGV4YW1wbGUuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzU2OTg1NDc5LCJleHAiOjE3NTY5ODkwNzl9.QD0zIW0e6Qu12g6kI6LP-NL91Gr_m7SW5J53P3quhjw",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost/franchise/franchise/search.php?id=5",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"franchise",
+								"search.php"
+							],
+							"query": [
+								{
+									"key": "id",
+									"value": "5"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "view.php",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoyLCJlbWFpbCI6InFhZHNAZ21haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTcwNDk5NDEsImV4cCI6MTc1NzA1MzU0MX0.kbggvkcoY-2cpVlmOknG3Z2cVWu25RLXQUkJfbKcFPQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost/franchise/franchise/view.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"franchise",
+								"view.php"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "project",
+			"item": [
+				{
+					"name": "create.php",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJlbWFpbCI6ImFkbWluQGV4YW1wbGUuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzU3MzE4NTg2LCJleHAiOjE3NTczMjIxODZ9.DLX4CUW7Kwj4uZ3t08IRICatAl1HBkQfZdwuYtznBBM",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"franchise_id\": 5,\r\n  \"partner_name\": \"John\",\r\n  \"client_name\": \"ACME Ltd\",\r\n  \"mobile\": \"9876543210\",\r\n  \"project_type\": \"web_development\",\r\n  \"project_startdate\": \"2025-09-10\",\r\n  \"deadline\": \"2025-09-30\",\r\n  \"status\": \"pending\",\r\n  \"project_value\": 50000,\r\n  \"total_price\": 60000,\r\n  \"partner_fee\": 10000,\r\n  \"partial_amount\": 20000,\r\n  \"project_categories\": \"seo,branding\",\r\n  \"total_reviews\": 5,\r\n  \"completed_reviews\": 0\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost/franchise/project/create.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"project",
+								"create.php"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update.php",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJlbWFpbCI6ImFkbWluQGV4YW1wbGUuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzU3MzE4NTg2LCJleHAiOjE3NTczMjIxODZ9.DLX4CUW7Kwj4uZ3t08IRICatAl1HBkQfZdwuYtznBBM",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{  \r\n  \"id\" : 3,\r\n\r\n  \"status\": \"completed\",\r\n  \"partner_fee\": 5000\r\n}\r\n"
+						},
+						"url": {
+							"raw": "http://localhost/franchise/project/update.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"project",
+								"update.php"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "serach.php",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJlbWFpbCI6ImFkbWluQGV4YW1wbGUuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzU3MzE4NTg2LCJleHAiOjE3NTczMjIxODZ9.DLX4CUW7Kwj4uZ3t08IRICatAl1HBkQfZdwuYtznBBM",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost/franchise/project/search.php?id-",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"project",
+								"search.php"
+							],
+							"query": [
+								{
+									"key": "id-",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "view.php",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoyLCJlbWFpbCI6InFhZHNAZ21haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTczMTkzMDgsImV4cCI6MTc1NzMyMjkwOH0._2pSHXANZ9-RWKFlKvlJ1srIKhHwD1oISfbkQ07Pd7o",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost/franchise/project/view.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"project",
+								"view.php"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "reports",
+			"item": [
+				{
+					"name": "summary.php",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var template = `\r",
+									"<canvas id=\"myChart\" height=\"75\"></canvas>\r",
+									"\r",
+									"<script src=\"https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js\"></script> \r",
+									"\r",
+									"<script>\r",
+									"    var ctx = document.getElementById(\"myChart\");\r",
+									"\r",
+									"    var myChart = new Chart(ctx, {\r",
+									"        type: \"bar\",\r",
+									"        data: {\r",
+									"            labels: [\"Total Franchises\", \"Total Projects\", \"Completed Projects\", \"Pending Projects\", \"Total Revenue\"],\r",
+									"            datasets: [{\r",
+									"                data: [{{response.data.total_franchises}}, {{response.data.total_projects}}, {{response.data.completed_projects}}, {{response.data.pending_projects}}, {{response.data.total_revenue}}],\r",
+									"                \r",
+									"                // Change these colours to customize the chart\r",
+									"                backgroundColor: [\"#003f5c\", \"#58508d\", \"#bc5090\", \"#ff6361\", \"#ffa600\"],\r",
+									"            }]\r",
+									"        },\r",
+									"        options: {\r",
+									"            legend: { display: false },\r",
+									"            title: {\r",
+									"                display: true,\r",
+									"                text: 'Franchise Summary'\r",
+									"            },\r",
+									"            scales: {\r",
+									"                xAxes: [{\r",
+									"                    display: true,\r",
+									"                    scaleLabel: {\r",
+									"                        display: true,\r",
+									"                        labelString: 'Metrics'\r",
+									"                    }\r",
+									"                }],\r",
+									"                yAxes: [{\r",
+									"                    display: true,\r",
+									"                    scaleLabel: {\r",
+									"                        display: true,\r",
+									"                        labelString: 'Count'\r",
+									"                    }\r",
+									"                }]\r",
+									"            }\r",
+									"        }\r",
+									"\r",
+									"    });\r",
+									"\r",
+									"    // Access the data passed to pm.visualizer.set() from the JavaScript\r",
+									"    // code of the Visualizer template\r",
+									"    pm.getData(function (err, value) {\r",
+									"        myChart.data.datasets[0].data = value.response.data;\r",
+									"        myChart.update();\r",
+									"    });\r",
+									"\r",
+									"</script>`;\r",
+									"  \r",
+									"function constructVisualizerPayload() {\r",
+									"    var res = pm.response.json();\r",
+									"    \r",
+									"    var visualizerData = {\r",
+									"        data: {\r",
+									"            total_franchises: res.data.total_franchises,\r",
+									"            total_projects: res.data.total_projects,\r",
+									"            completed_projects: res.data.completed_projects,\r",
+									"            pending_projects: res.data.pending_projects,\r",
+									"            total_revenue: res.data.total_revenue\r",
+									"        }\r",
+									"    };\r",
+									"\r",
+									"    return {response: visualizerData};\r",
+									"}\r",
+									"\r",
+									"pm.visualizer.set(template, constructVisualizerPayload());"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoyLCJlbWFpbCI6InFhZHNAZ21haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTcwNTI5ODAsImV4cCI6MTc1NzA1NjU4MH0.UIvJn9dKFNFsc5DBH_hbf2W3g16SOyWTny9vD6hSqMs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost/franchise/reports/summary.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"reports",
+								"summary.php"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "projects.php",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var template = `\r",
+									"<canvas id=\"myChart\" height=\"75\"></canvas>\r",
+									"\r",
+									"<script src=\"https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js\"></script> \r",
+									"\r",
+									"<script>\r",
+									"    var ctx = document.getElementById(\"myChart\");\r",
+									"\r",
+									"    var myChart = new Chart(ctx, {\r",
+									"        type: \"bar\",\r",
+									"        data: {\r",
+									"            labels: [],\r",
+									"            datasets: [{\r",
+									"                data: [],\r",
+									"                \r",
+									"                // Change these colours to customize the chart\r",
+									"                backgroundColor: [\"#003f5c\", \"#58508d\", \"#bc5090\", \"#ff6361\", \"#ffa600\"],\r",
+									"            }]\r",
+									"        },\r",
+									"        options: {\r",
+									"            legend: { display: false },\r",
+									"            title: {\r",
+									"                display: true,\r",
+									"                text: 'Project Value Distribution'\r",
+									"            },\r",
+									"            scales: {\r",
+									"                xAxes: [{\r",
+									"                    display: true,\r",
+									"                    scaleLabel: {\r",
+									"                        display: true,\r",
+									"                        labelString: 'Project Type'\r",
+									"                    }\r",
+									"                }],\r",
+									"                yAxes: [{\r",
+									"                    display: true,\r",
+									"                    scaleLabel: {\r",
+									"                        display: true,\r",
+									"                        labelString: 'Project Value'\r",
+									"                    }\r",
+									"                }]\r",
+									"            }\r",
+									"        }\r",
+									"\r",
+									"    });\r",
+									"\r",
+									"    // Access the data passed to pm.visualizer.set() from the JavaScript\r",
+									"    pm.getData(function (err, value) {\r",
+									"        myChart.data.datasets[0].data = value.response.data.map(item => item.project_value);\r",
+									"        myChart.data.labels = value.response.data.map(item => item.project_type);\r",
+									"        myChart.update();\r",
+									"    });\r",
+									"\r",
+									"</script>`;\r",
+									"\r",
+									"function constructVisualizerPayload() {\r",
+									"    var res = pm.response.json();\r",
+									"    \r",
+									"    var visualizerData = {\r",
+									"        // Data takes an array of project values\r",
+									"        data: res.data\r",
+									"    };\r",
+									"\r",
+									"    return {response: visualizerData};\r",
+									"}\r",
+									"\r",
+									"pm.visualizer.set(template, constructVisualizerPayload());"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoyLCJlbWFpbCI6InFhZHNAZ21haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTcwNTI5ODAsImV4cCI6MTc1NzA1NjU4MH0.UIvJn9dKFNFsc5DBH_hbf2W3g16SOyWTny9vD6hSqMs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"status\": \"completed\",\r\n  \"project_type\": \"web_development\",\r\n  \"page\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost/franchise/reports/projects.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"reports",
+								"projects.php"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "franchises.php",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var template = `\r",
+									"<canvas id=\"myPieChart\" height=\"75\"></canvas>\r",
+									"\r",
+									"<script src=\"https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js\"></script> \r",
+									"\r",
+									"<script>\r",
+									"    var ctx = document.getElementById(\"myPieChart\");\r",
+									"\r",
+									"    var myPieChart = new Chart(ctx, {\r",
+									"        type: \"pie\",\r",
+									"        data: {\r",
+									"            labels: [],\r",
+									"            datasets: [{\r",
+									"                data: [],\r",
+									"                backgroundColor: [\"#003f5c\", \"#58508d\", \"#bc5090\", \"#ff6361\", \"#ffa600\"],\r",
+									"            }]\r",
+									"        },\r",
+									"        options: {\r",
+									"            title: {\r",
+									"                display: true,\r",
+									"                text: 'Franchise Revenue Distribution'\r",
+									"            }\r",
+									"        }\r",
+									"    });\r",
+									"\r",
+									"    pm.getData(function (err, value) {\r",
+									"        myPieChart.data.datasets[0].data = value.response.data.map(franchise => franchise.total_revenue);\r",
+									"        myPieChart.data.labels = value.response.data.map(franchise => franchise.name);\r",
+									"        myPieChart.update();\r",
+									"    });\r",
+									"</script>`;\r",
+									"\r",
+									"function constructVisualizerPayload() {\r",
+									"    var res = pm.response.json();\r",
+									"    \r",
+									"    var visualizerData = {\r",
+									"        data: res.data\r",
+									"    };\r",
+									"\r",
+									"    return {response: visualizerData};\r",
+									"}\r",
+									"\r",
+									"pm.visualizer.set(template, constructVisualizerPayload());"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoyLCJlbWFpbCI6InFhZHNAZ21haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTcwNTI5ODAsImV4cCI6MTc1NzA1NjU4MH0.UIvJn9dKFNFsc5DBH_hbf2W3g16SOyWTny9vD6hSqMs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost/franchise/reports/franchises.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"reports",
+								"franchises.php"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "project_review",
+			"item": [
+				{
+					"name": "create.php",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJlbWFpbCI6ImFkbWluQGV4YW1wbGUuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzU3MzkzMTc1LCJleHAiOjE3NTczOTY3NzV9.OKh_dqU9DdLWOHTeDY3QLSyZerqkDnhFKKM1NPtuXwo",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"project_id\": 2,\r\n  \"title\": \"UI design\",\r\n  \"review_content\": \"hello checkk\",\r\n  \"description\": \"homepage and dashboard screens\",\r\n  \"status\": \"completed\",\r\n  \"rating\": 4\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost/franchise/project_review/create.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"project_review",
+								"create.php"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update.php",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJlbWFpbCI6ImFkbWluQGV4YW1wbGUuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzU3NDAwMDY3LCJleHAiOjE3NTc0MDM2Njd9.bIoWO3v5kHYkJcPzQTM43thq4XVj9wJF_zEaKY6vkMA",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"id\": 5,\r\n  \"title\": \"final meeting avlothannn\",\r\n  \"description\": \"all ui issues fixed\",\r\n  \"review_content\": \"verified responsiveness and design\",\r\n  \"status\": \"completed\",\r\n  \"rating\": 5\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost/franchise/project_review/update.php",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"project_review",
+								"update.php"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "search.php",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJlbWFpbCI6ImFkbWluQGV4YW1wbGUuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzU3NDAwMDY3LCJleHAiOjE3NTc0MDM2Njd9.bIoWO3v5kHYkJcPzQTM43thq4XVj9wJF_zEaKY6vkMA",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost/franchise/project_review/search.php?id=5",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"project_review",
+								"search.php"
+							],
+							"query": [
+								{
+									"key": "id",
+									"value": "5"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "view.php",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJlbWFpbCI6ImFkbWluQGV4YW1wbGUuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzU3NDAwMDY3LCJleHAiOjE3NTc0MDM2Njd9.bIoWO3v5kHYkJcPzQTM43thq4XVj9wJF_zEaKY6vkMA",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost/franchise/project_review/view.php?id=5",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"franchise",
+								"project_review",
+								"view.php"
+							],
+							"query": [
+								{
+									"key": "id",
+									"value": "5"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
